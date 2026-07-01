@@ -99,7 +99,7 @@ function App() {
          <h2 className='text-2xl font-bold'>Your Todos</h2>
          <div className="todos">
           {todos.length ===0 && <div className='m-5'>No Todos to display</div> }
-             //If both of those are false — you're in the COMPLETED TASKS view,
+          {/*If both of those are false — you're in the COMPLETED TASKS view,*/}
           {todos.filter(item=>showCompleted || item.isCompleted===true).map(item=>{
             return <div key={item.id} className={"p-2 rounded-xl bg-white todo flex my-4 justify-between"}>
               <div className='flex gap-5'>
